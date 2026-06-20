@@ -70,4 +70,4 @@ python jarvis.py
 
 ## 👤 Author
 
-Jack – CS Student
+Faiza – CS Student
