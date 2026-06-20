@@ -36,7 +36,7 @@ Project1_Jarvis/
 ##  How to Run
 
 1. Clone this repository
-git clone https://github.com/YOUR_USERNAME/Project1_Jarvis.git
+git clone https://github.com/Student-Faiza/Project1_Jarvis.git
 
 2. Install dependencies
 pip install SpeechRecognition pyttsx3 google-genai pyaudio requests
